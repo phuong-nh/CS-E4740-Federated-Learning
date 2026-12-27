@@ -1,32 +1,96 @@
-# CS-E4740 - Federated Learning 
-## course offered during spring 2024 at [Aalto University](https://www.aalto.fi/en) 
+# 📡 Federated Learning – CS-E4740 (Spring 2025, Aalto University)
 
-You can formally enrol this course as 
-- university (of applied science) student in Finland (contact your study administrator for details) 
-- adult learner in Finland via <a href="https://www.aalto.fi/en/admission-services/non-degree-studies-exchange-studies-studies-under-the-flexible-study-right-agreement-joo#0-non-degree-studies/">  Non-Degree Studies at Aalto University </a> 
-- student at Chalmers, KTH (Sweden), NTNU (Norway), DTU (Denmark) via <a href="https://forms.gle/uSK2Uw71aLVqnymWA"> **Registration for Nordic Tech Five** </a> 
+Welcome to the GitHub repository for **CS-E4740 - Federated Learning**, a master-level course offered every spring at **Aalto University**. 
+This course introduces the foundations and applications of **Federated Learning (FL)**—a privacy-preserving and decentralized 
+approach to training machine learning models on distributed data.
 
-Anybody interested in following the course (without formal enrolment) <a href="https://forms.gle/uSK2Uw71aLVqnymWA"> **Subscribe to the course mailing list** </a> 
+> 📘 Lecture notes are published as a Springer textbook:  
+> **Alexander Jung, _Federated Learning: From Theory to Practice_ (Springer, 2026)**, ISBN 978-981-95-1009-2 — [Springer](https://link.springer.com/book/10.1007/978-981-95-1009-2) · [arXiv preprint](https://arxiv.org/abs/2505.19183)
+
+---
+
+## 🧠 What You Will Learn
+
+- Formulate federated learning tasks as **distributed optimization problems**
+- Design scalable and privacy-aware **FL algorithms**
+- Understand the role of **non-IID data**, **secure aggregation**, and **trustworthy AI**
+- Apply FL to real-world applications like **weather prediction**, **healthcare**, and **recommendation systems**
+
+---
+
+## 📖 Course Materials
+
+- ✅ **Lecture Slides** (based on the Springer textbook)
+- 📓 **Jupyter Notebooks** and Python demos
+- 🧪 **Assignments** and exercises
+- 🧵 **Real-world datasets** for hands-on projects
+- 📚 Additional readings on topics like **differential privacy**, **robustness**, and **personalization**
+
+---
+
+## 🎓 Enrollment Options
+
+### 🏫 Finnish University Students
+Enroll via Sisu. Contact your study coordinator for official registration.
+
+### 🌐 Open Access Learners
+Anyone can follow the course as open educational content. Subscribe to the [course mailing list](https://forms.gle/Gm1vD7XqodsoyNDVA) for updates.
+
+---
+
+## 🚀 Course Schedule (Spring 2026)
 
 
-<a href="material/Lectures.md"> **Lectures** </a>   *** <a href="material/ResponseStudentFeedback2023.pdf"> **What's New?** </a> *** <a href="material/Assignments.md"> **Assignments** </a> *** <a href="material/Studentproject.md"> **FL Project** </a>
+> 📅 TBA
 
-## Abstract
+---
 
-Federated learning (FL) enables decentralized training of machine learning models, eliminating the need to 
-collect local datasets at a central location. This course teaches the application of linear algebra and calculus to 
-analyze and design FL systems, addressing real-world applications such as weather prediction and healthcare. 
-You will learn to formulate FL applications as optimization problems and solve them with distributed algorithms. 
-Students have the option to extend the course to 10 credits by completing a student project. This student project 
-might be used to pilot ideas (e.g., for your doctoral research) and get peer feedback on them. 
+## 🔗 Related Resources
 
-To get a more concrete idea of what to expect, have a look at the  <a href="material/FL_LectureNotes.pdf"> draft for the lecture notes. </a> 
+- [📙 Machine Learning: The Basics](https://link.springer.com/book/10.1007/978-981-16-8193-6) – Introductory ML textbook by Alexander Jung
+- [🌐 My Personal Site](https://MachineLearningforAll.github.io)
+- [📺 YouTube Lectures](https://www.youtube.com/@alexjung111)
 
-## References
-<a id="1">[1]</a> 
-A. Jung, "Machine Learning. The Basics," Springer, Singapore, 2022. available via Aalto library [here](https://primo.aalto.fi/discovery/search?query=any,contains,machine%20learning%20the%20basics&tab=LibraryCatalog&search_scope=MyInstitution&vid=358AALTO_INST:VU1&lang=en&offset=0). [preprint](https://mlbook.cs.aalto.fi). 
+---
 
-## Additional Material
+## 🧭 How to Contribute or Follow
 
-- [Federated learning: Basics and application to the mobile keyboard (ML Tech Talks)](https://www.youtube.com/watch?v=IXI1AjimfmE)
-- [Network Flows in Federated Learning (slides for an IEEE Seminar Talk)](/slides/IEEE_Finland_CSS_RAS_SMCS.pdf)
+- 🌟 Star the repo to stay updated
+- 🐛 Open issues for feedback or suggestions
+- 🧠 Want to help? Fork the repo and suggest improvements or new examples
+
+---
+
+## 🏷 Keywords
+
+> `federated-learning` `distributed-learning` `privacy-preserving-ml`  
+> `non-IID` `secure-aggregation` `optimization` `trustworthy-ai`  
+> `springer-textbook` `open-courseware` `decentralized-ai`
+
+---
+
+## 💶 Funding
+
+Supported by *XAI-based software-defined energy networks via packetized management for fossil fuel-free next-generation of industrial cyber-physical systems (X-SDEN)* ([Research Council of Finland](https://www.aka.fi/en/), decision no. 349966); *Forward-Looking AI Governance in Banking and Insurance (FLAIG)* ([Business Finland](https://www.businessfinland.fi/en/), record no. 7360/31/2023); *A Mathematical Theory of Trustworthy Federated Learning* ([Research Council of Finland](https://www.aka.fi/en/), decision no. 363624); and *A Mathematical Theory of Federated Learning (TRUST-FELT)* ([Jane and Aatos Erkko Foundation](https://jaes.fi/en/), decision no. A835).
+
+---
+
+## 📜 License
+
+Different parts of this repository carry different terms, because not all of it
+is ours to license:
+
+| Material | Terms |
+|----------|-------|
+| Lecture slides, written material, project templates and review sheets | **CC BY 4.0** |
+| Notebooks, Python demos and scripts | **MIT** |
+| `FLBook.pdf` | CC BY 4.0. Aalto University edition; the Springer edition (ISBN 978-981-95-1009-2) is separately copyrighted |
+| Student project samples (`FLProject_Sample*.pdf`, `FLReportSample.pdf`) | © the respective student authors |
+| `Edition2024/ADictML.pdf` | CC BY 4.0 — see [10.5281/zenodo.21569296](https://doi.org/10.5281/zenodo.21569296) |
+
+Datasets redistributed with the assignments come from the
+[Finnish Meteorological Institute](https://en.ilmatieteenlaitos.fi/open-data).
+
+---
+
+**© 2025 Alexander Jung – Aalto University, Department of Computer Science**
